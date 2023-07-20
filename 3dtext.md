@@ -1,0 +1,3 @@
+- /createtext 'texto' - Crea un texto
+- /deletetext 'id' - Eliminas un texto
+- /nearbytexts - Obtienes los textos cercanos
