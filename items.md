@@ -1,0 +1,14 @@
+- /rec - Recargas el arma que lleves en la mano
+- /cambiarfrecuencia 'hz' - Cambias la frecuencia del Walkie-Talkie
+- /gchaleco - Guardas el chaleco en el inventario
+- /guardararma - Guardas el arma que tengas en la mano en el inventario
+- /guardararmas - Guardas tus armas en el inventario
+- /tirarc o /tirarcigarro - Tiras el cigarro que estabas fumando
+- /cambiarmano - Cambias el cigarro de mano (Comando Desactivado)
+- /daritem 'jugador' - Dar un items de tu inventario a otro jugador
+- /guardaritem - Guardas el item que estabas dando en tu inventario (Comando Desactivado)
+- /giveitem 'jugador' 'id' 'razon?' - Giveas un item a otro jugador o a ti mismo
+- /givecargador 'jugador' 'id arma' - Dar un cargador de x arma a otro jugador
+- /dormir - Comienzas a dormir dentro de un vehiculo
+- /dni 'jugador (opcional)' - Entregas tu dni a otro jugador o lo revisas tu mismo
+- /cogermochila o /recogermochila - Recojes una mochila del suelo
