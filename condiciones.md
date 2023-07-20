@@ -1,0 +1,4 @@
+- /anularcon - Realiza algo con las condiciones (no tengo claro que hace)
+- /condiciones - Abre el panel de condiciones (Comando desactivado)
+- /nuevascondiciones - Cambias las condiciones del panel
+- /condiciones - Revisas las condiciones actuales
