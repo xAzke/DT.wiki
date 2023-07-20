@@ -1,0 +1,7 @@
+- /radio o /radiostaff - Activas la radio del vehiculo (La radiostaff crea un parlate pegado al jugador)
+- /radiolocal 'artista / cancion' - Busca un artista o cancion en internet para luego reproducirla
+- /radioc - Realiza casi la misma funcion que el /radiolocal
+- /r+ o /rs+ - Subes el volumen de la musica
+- /r- p /rs- - Bajas el volumen de la musica
+- /yt o /youtube - Crea un reproductor de youtube (Comando Obsoleto)
+- /STOP o /nomusic o /noradio - Dejas de escuchas todas las radios de vehiculos o staff
