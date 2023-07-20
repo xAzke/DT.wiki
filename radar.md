@@ -1,0 +1,1 @@
+- /minimapa - Activas o desactivas el radar
