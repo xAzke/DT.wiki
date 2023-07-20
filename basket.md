@@ -1,0 +1,5 @@
+- /coger - Recoges la pelota de basket
+- /pasarbalon - Pasas a otro jugador el balon de basket
+- /dejarbalon - Dejas el balon de basket
+- /tirar - Lanzas el balon de basket
+- /ayudabaloncesto - Muestra los comandos del sistema de basket
