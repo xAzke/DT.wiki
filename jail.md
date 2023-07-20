@@ -1,0 +1,3 @@
+- /tiempo - Revisas tu tiempo restante en jail
+- /verjailde o /jailde o /vertiempode o /tiempode 'jugador' - Revisas el tiempo de otro jugador en jail
+- /unjail 'id sancion' - Sacas de jail a un jugador
