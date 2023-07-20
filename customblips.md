@@ -1,0 +1,1 @@
+- /hud - Activas o desactivas los puntos cardinales
