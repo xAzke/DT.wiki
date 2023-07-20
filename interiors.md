@@ -1,0 +1,26 @@
+- /createinterior 'id' 'costo' 'tipo' 'nombre' - Creas un interior en tu posicion actual
+- /deleteinterior o /delinterior 'id' - Eliminas un interior en concreto
+- /setinterior 'id' - Cambias la posicion de un interior en concreto
+- /setinteriorinside - Cambias el 'interior' de un interior (xD)
+- /setinteriorinsideveh - Actualizas la posicion que obtendran los vehiculos al entrar al interior
+- /setinterioroutsideveh - Actualizas la posicion que obtendran los vehiculos al salir del interior
+- /setinteriorprice 'costo' - Cambias el valor de un interior
+- /setinteriorname 'nombre' - Cambias el nombre del interior
+- /setinteriorowner 'jugador' - Cambias el dueño del interior
+- /getinterior - Obtienes algunos datos del interior en el que te encuentras
+- /vendera 'jugador' - Vendes el interior a otro jugador (Comando desactivado)
+- /sellinterior o /venderpropiedad o /venderint - Vendes un interior que este a tu nombre
+- /nearbyints - Obtienes los interiores cercanos a ti
+- /trasladarinterior - Cambias un interior de posicion
+- /gotointerior 'id' - Te warpeas a un interior en concreto
+- /precintarinterior 'id' - Precintas un interior en concreto (Disponible unicamente para la faccion de policia)
+- /quitarprecinto 'id' - Quitas el precinto de un interior en concreto (Disponible unicamente para la faccion de policia)
+- /timbre 'id' - Tocas el timbre de algun interior
+- /mirilla - Miras dentro de un interior
+- /asociarinteriores 'int 1' 'int 2' - Asocias un interior con otro (Ni idea para que se utiliza)
+- /intgenerico 'id' - Cambias el interior de una propiedad a uno generico
+- /recoger o /recaudar - Obtienes las ganancias de un local (Comando desactivado)
+- /puntoreparto 'id' - Cambias el punto de entrega de la mercancia de la faccion TTL
+- /comprarint 'tipo' - Compras un interior
+- /fixints - Arregla unas cosas en la base de datos (Comando Desactivado)
+- /locales o /casas o /negocios - Abre un panel donde muestra los interiores a la venta
