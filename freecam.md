@@ -1,0 +1,1 @@
+- /freecam - Activas la camara libre
