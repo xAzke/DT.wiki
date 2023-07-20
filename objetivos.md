@@ -1,0 +1,1 @@
+- /objetivos - Consultas los objetivos de tu personaje (Comando Desactivado)
