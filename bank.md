@@ -1,0 +1,8 @@
+- /createatm - Crea un cajero en tu posicion actual
+- /createbank - Crea un ped del banco en tu posicion actual
+- /nearbyatms o /nearbybanks - Obtienes los cajeros y bancos cercanos
+- /deletebank o /delbank o /deleteatm o /delatm 'id' - Borras un cajero o banco
+- /ingresar o /depositar 'cantidad' - Ingresas dinero al banco
+- /retirar o /sacar 'cantidad' - Retiras dinero del banco
+- /saldo o /balance - Revisa cuando dinero tienes en el banco
+- /apagaralarma - Apagas la alarma del interio del banco
