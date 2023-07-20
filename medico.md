@@ -1,0 +1,13 @@
+- /camilla 'jugador' - Subes o bajas a un jugador de la camilla
+- /sacarcamilla - Sacas una callima de la ambulancia
+- /faleatorio - Creas un fuego aleatorio entre los que estan disponibles
+- /fquitar - Remueves el fuego creado
+- /curar 'jugador' - Curas a un jugador en concreto
+- /reanimar - Intentas reanimar a un jugador en concreto
+- /heridas 'jugador (opcional)' - Consultas tus heridas o las de otro jugador
+- /llevarse 'jugador' - Te llevas a un jugador
+- /ingresos - Entras a la sala de ingresos
+- /singresos - Te retiras de la sala de ingresos
+- /pase 'jugador' - Das o retiras un pase de ingreso medico a un jugador
+- /curarme - Te curas tu solo en caso de no tener medicos conectados
+- /ref - Solicitas refuerzos
