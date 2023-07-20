@@ -1,0 +1,2 @@
+- /Toggle Driveby - Activas el modo Driveby
+- /Next driveby weapon o /Previous driveby weapon - Cambias a la arma siguente o vuelves a la arma anterior
