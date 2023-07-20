@@ -1,0 +1,6 @@
+- /createperiodicos - Creas un perioduco en tu posicion actual
+- /nearbyatms o /nearbyperiodicos - Consultas los periodicos cercanos a tu personaje
+- /deleteperiodico 'id' - Borras un punto de periodicos en concreto
+- /editarperiodico - Editas el periodico de la ciudad
+- /leerperiodico - Lees el periodico
+- /tirarperiodico - Tiras un periodico a la basura
