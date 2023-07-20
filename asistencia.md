@@ -1,0 +1,3 @@
+- /ayuda o /asistencia - Abres el panel de asistencia del servidor
+- /sugerencias - Solicita un panel de sugerencias? (Comando desactivado)
+- /ayuda - Abres el panel de soporte administrativo (Tienen los mismos comandos)
