@@ -1,0 +1,30 @@
+- /createfuelpoint 'nombre' - Creas una gasolinera en tu posicion actual
+- /createvehicle o /makevehicle 'id' - Creas un vehiculo en tu posicion actual
+- /deletevehicle o /delvehicle 'id' - Eliminas un vehiculo por completo
+- /repairvehicle o /fixvehicle 'jugador' - Reparas tu vehiculo o el de otro jugador
+- /repairvehicles o /fixvehicles - Reparas todos los vehiculos del servidor
+- /fillvehicles o /fuelvehicles o /refillvehicles - Rellenas de gasolina todos los vehiculos del servidor
+- /respawnvehicle o /regenerarvehicle o /rv 'id' - Respawneas un vehiculo en concreto
+- /respawnvehicles o /regenerarvehicles o /rvs - Respawneas todos los vehiculos del servidor
+- /parkstaff - Estacionas un vehiculo en la posicion actual
+- /getvehicle 'id' - Traes a tu posicion actual un vehiculo en concreto
+- /gotovehicle 'id' - Te warpeas a un vehiculo en concreto
+- /vehicleid o /thisvehicle - Obtienes la id de tu vehiculo actual
+- /oldvehicleid o /oldvehicle - Obtienes la id de tu vehiculo anterior
+- /setvehiclecolor o /setcolor 'r' 'g' 'b' 'r2' 'g2' 'b2' - Cambias el color de tu vehiculo actual
+- /setvehiclefaction 'jugador' 'faccion' - Seteas el vehiculo de un jugador a una faccion en concreto
+- /ultimoconductor o /uc - Obtienes el ultimo conductor de este vehiculo
+- /ultimogolpe o /ug - Obtienes la ultima persona que golpeo este vehiculo
+- /lockvehicle - Cierras tu vehiculo actual
+- /toggleengine - Enciendes o apagas el motor de tu vehiculo actual
+- /togglelights - Enciedes o apagas las luces de tu vehiculo actual
+- /temporaryvehicle o /tempvehicle o /vehicle 'id' - Creas un vehiculo temporal
+- /setowner o /cambiarpropietario 'nuevo propietario' - Cambias el propietario de tu vehiculo actual
+- /darpapeles - Das los papeles de tu vehiculo a otro jugador (Comando Obsoleto)
+- /vendervehicle 'jugador' 'cantidad' - Vendes tu vehiculo a otro jugador
+- /comprarveh - Aceptas la compra de un vehiculo
+- /cinturon - Te abrochas o te quitas el cinturon de seguridad
+- /nearbyvehicles - Consultas los vehiculos cercanos a tu personaje
+- /solicitarnuevoid - Solicitas un nuevo id para el vehiculo actual (Comando Desactivado)
+- /dmal - Comando para desbugear el maletero del vehiculo
+- /cepo 'id' 'razon' - Colocas un cepo en un vehiculo en concreto
