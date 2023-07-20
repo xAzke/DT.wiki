@@ -1,0 +1,7 @@
+- /tgui - Abres un panel de reserva de habitaciones (Comando desactivado)
+- /pene - Crea un objeto pegado al jugador
+- /nudeme - Ni idea para que sirve este comando
+- /savepeds - Guarda las posiciones de algunos peds (Cuales peds? idk) (Comando desactivado)
+- /loadpeds - Carga los peds guardados (Nuevamente idk) (Comando desactivado)
+- /createsexped 'skin' 'animacion' 'genero' - Crea un ped para ¿servicios? (Comando desactivado)
+- /hs - Obtienes una lista de skins del clubsex (Comando desactivado)
