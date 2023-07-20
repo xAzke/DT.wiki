@@ -1,0 +1,3 @@
+- /getweather - Obtienes el tiempo actual (Comando Desactivado)
+- /clima - Abre una ventana para controlar el clima
+- /prevision - Estableces el clima siguente al actual
