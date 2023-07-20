@@ -1,0 +1,19 @@
+- /il - Enciendes el auxiliar izquerdo del vehiculo
+- /ir - Enciendes el auxiliar derecho del vehiculo
+- /indicator_left - Misma funcion que el /il (Comando Desactivado)
+- /indicator_right - Misma funcion que el /ir (Comando Desactivado)
+- /taparmatricula - Tapas la matricula de tu vehiculo actual
+- /destaparmatricula - Destapas la matricula de tu vehiculo actual
+- /matricula - Consultas la matricula de tu vehiculo actual
+- /localizarvehiculo o /lveh 'id' - Localizas un vehiculo en concreto
+- /matriculas - Consultas las matriculas de los vehiculos cercanos a tu personaje
+- /mideposito - Consultas los vehiculos que tengas en el deposito
+- /retirardepo 'id' - Retiras un vehiculo del deposito (Comando Desactivado)
+- /misvehs o /misvehiculos o /miscoches - Obtienes una lista de los vehiculos que estan a tu nombre
+- /puertas - Abres un panel para controlar las puertas de tu vehiculo
+- /gear_up - Subes la marcha del vehiculo
+- /gear_down - Bajas la marcha del vehiculo
+- /gear_n o /gear_neutral o /gear_neutralize - Pones el vehiculo en neutro
+- /reno - Estableces los vehiculos que esten hace mucho tiempo como inactivos (Comando Desactivado)
+- /refaseo - Refaseas las mejoras de un vehiculo
+- /limitador - Estableces un limitador para la velocidad maxima de un vehiculo
