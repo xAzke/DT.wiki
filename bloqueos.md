@@ -1,0 +1,4 @@
+- /nearbybloqueos - Obtienes los bloqueos cercanos
+- /quitarbloqueo 'id' - Remueves un bloqueo en concreto
+- /quitarbloqueos - Remueves todos los bloqueos
+- /bloqueos - Muestar el panel de bloqueos
