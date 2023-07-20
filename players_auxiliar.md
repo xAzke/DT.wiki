@@ -1,0 +1,10 @@
+- /andar 'id' - Cambias tu estilo de caminata
+- /casarse 'jugador' - Te casas con otro jugador
+- /pagar 'jugador' 'cantidad' - Pagas una cantidad de dinero a un jugador
+- /tb - Actualizas las barras de necesidades (Comando Desactivado)
+- /yo - Consultas tu /yo actual
+- /eyo 'texto' - Cambias la descripcion de tu personaje
+- /hud - Activas o desactivas las barras de necesidades
+- /tlag - Cambias la distancia de vision actual
+- /avisarmd - Avisas a los medicos sobre un accidente
+- /volver - Vuelves a la zona donde falleciste
