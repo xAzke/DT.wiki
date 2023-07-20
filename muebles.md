@@ -1,0 +1,6 @@
+- /muebles - Activas el modo amueblar
+- /emuebles - Entras al modo de edicion de los muebles
+- /guardarmuebles o /recogermuebles - Guardas todos los muebles de un interior
+- /cingresar 'cantidad' - Ingresas una cantidad de dinero a la caja fuerte
+- /cretirar 'cantidad' - Retiras una cantidad de dinero de la caja fuerte
+- /csaldo - Consultas el dinero que tienes en la caja fuerte
