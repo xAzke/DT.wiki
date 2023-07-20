@@ -1,0 +1,1 @@
+- /payday - Consultas cuando tiempo te queda para recibir el payday en tu personaje actual
