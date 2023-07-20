@@ -1,0 +1,71 @@
+# Nunca te respondas tu propia duda el sistema te va a banear si lo haces
+
+- /report o /reportar 'jugador' 'texto' - Reportas a un jugador (Comando obsoleto)
+- /duda 'texto' - Envias una duda
+- /resolverduda o /rd 'jugador' 'texto' - Respondes una duda
+- /dudas - Revisas las dudas pendientes
+- /gd 'jugador' - Revisas las dudas pendientes de un jugador
+- /aduda - Anulas una duda enviada
+- /misdudas o /edudas - Obtienes las estadisticas de las dudas
+- /valorar 'nota' - Valoras la respuesta del staff hacia tu duda
+- /banserial 'serial' 'horas' 'razon' - Baneas un serial en concreto
+- /banip 'ip' 'horas' 'razon' - Baneas una IP en concreto
+- /rbs 'serial' - Remueves el ban de un serial en concreto
+- /rbip 'ip' - Remueves el ban de una IP en concreto
+- /vehs o /vehiculos 'jugador' - Revisas los vehiculos de algun jugador
+- /ints o /interiores 'jugador' - Revisas los interiores de un jugador
+- /titular 'id' 'tipo' - Obtienes el titular de algunas de las siguentes opciones
+  - Tipo 1: Vehiculo (Debes poner la id del vehiculo y te devolvera el titular de ese vehiculo)
+  - Tipo 2: Interior (Debes poner la id del interior y te devolvera el titular de ese interior)
+  - Tipo 3: Numero Telefonico (Debes colocar el numero telefonico y te devolvera el titular de ese numero telefonico)
+- /vehsf 'faccion' - Obtienes los vehiculos de alguna faccion
+- /borrarmipj 'confirmacion' - Eliminaras tu personaje definitivamente
+- /inactivo 'id' - Colocas un vehiculo como inactivo (Comando obsoleto)
+- /activo 'id' - Colocas un vehiculo como activo (Comando obsoleto)
+- /inactivoMasivo - Coloca todos los vehiculos en un radio de 5 ¿metros? como inactivos (Comando desactivado)
+- /conectados o /agentes o /medicos o /mecanicos o /operativos - Obtienes un listado de los medicos y policias conectados
+- /aplicarck 'jugador' 'razon'
+- /sancionar 'jugador' - Abres el panel de sanciones
+- /sanciones 'jugador' - Revisas las sanciones de algun jugador
+- /low - Indica todos los jugadores que tienen menos del 30% de la salud
+- /genero 'jugador' 'genero' - Cambias del genero del personaje de algun jugador
+- /color 'jugador' 'color' - Cambias el color de piel del personaje de algun jugador
+- /edad 'jugador' 'edad' - Cambias la edad del personaje de algun jugador
+- /revivir 'jugador' 'salud' - Revives a algun jugador (Lo de la salud es opcional)
+- /reconectar 'jugador' - Reconectas a algun jugador
+- /desbug 'jugador' - Desbugeas a un jugador (Errores comunes de interiores o cosas asi)
+- /forzarpcu 'jugador' - Forzar el test de rol a algun jugador (Comando desactivado)
+- /mandarls 'jugador' - Envias a algun jugador a Los Santos
+- /get 'jugador' - Traes a un jugador hacia tu posicion
+- /goto 'jugador' - Vas hacia la posicion de un jugador
+- /setname 'jugador' 'nombre' - Cambias el nombre del personaje de algun jugador
+- /pagostaff 'jugador' 'cantidad' 'razon' - Realizas un cobro por una cantidad en concreto a un jugador (¡No es para dar dinero!)
+- /freeze o /unfreeze (Ambos comandos hacen la misma funcion) - Congelas y descongelas a un jugador
+- /sethealth o /sethp 'jugador' 'salud' - Cambias la salud de algun jugador
+- /kick 'jugador' 'razon' - Explusas a un jugador del servidor
+- /ban 'jugador' 'horas' 'razon' - Baneas a un jugador del servidor
+- /staff o /admins - Revisas los administradores conectados en el servidor
+- /staffduty o /adminduty o /modduty o /helperduty - Entras en servicio de staff
+- /vip - Activas el color VIP en el tab (Comando desactivado)
+- /datos 'jugador' - Obtienes algunos datos de un jugador en concreto
+- /fecha 'jugador (sin el _)' - Obtienes la ultima conexion de este personaje
+- /cambiarclave 'contraseña' - ¿Cambias la contraseña de tu cuenta?
+- /idiomas - ¿Obtienes la lista completa de idiomas o de los que tienes aprendidos?
+- /daridioma 'jugador' 'idioma' - Creo que te asigna otro idioma aprendido al 100% (Comando desactivado)
+- /spectate o /spec o /rcon ' jugador' - Specteas a otro jugador
+- /spec2 'jugador' - Ni idea su funcionamiento ¿algo mejorado del spec anterior? (Comando desactivado)
+- /getpos - Obtienes la posicion actual, rotacion actual, interior y la zona del mapa
+- /horas - Obtienes las horas jugadas con el personaje actual 
+- /gotopos 'x' 'y' 'z' 'int' 'dim' - Teletransporte a coordenadas en concreto
+- /objetos - Activas el modo de ver las ID de los objetos del mapa
+- /dobjetos - Desactivas el modo de ver las ID de los objetos del mapa
+- /enc4312 - Activas o desactivas el modo encubierto en el /staff (Comando desactivado)
+- /ayudavip - Muestra los comandos VIP (Comando desactivado)
+- /skinvip - Te asignas una skin random VIP de la lista de skins
+- /ponerskinvip - Te colocas tu skin VIP
+- /mivip - Revisas el estado de tu VIP
+- /mping - Obtienes la media de ping del servidor
+- /id 'jugador' - Obtienes la ID de algun jugador
+- /jp - Activas o desactivas el jetpack
+- /bs81 - Ni idea para que sirve este comando
+- /bs82 - Ni idea para que sirve este comando
