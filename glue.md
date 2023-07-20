@@ -1,0 +1,2 @@
+- /glue - Te pegas a un vehiculo
+- /unglue - Te despegas de un vehiculo
