@@ -1,0 +1,1 @@
+- /mods - Abres el panel de mods (Comando desactivado y/o obsoleto)
