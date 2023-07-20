@@ -1,0 +1,1 @@
+- /nochica - Remueve el shader de una textura (Ni idea para que funciona esto) (Comando Desactivado)
