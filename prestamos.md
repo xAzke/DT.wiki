@@ -1,0 +1,4 @@
+- /prestamo 'tipo' - Obtienes una lista de los prestamos que tengas activos
+- /impago - Obtienes informacion acerca del impago del prestamo
+- /pagarprestamo o /pagarcuota - Pagas una cuota del prestamo por adelantado
+- /cuota 'tipo' 'cantidad' - Cambias el costo de cada cuota del prestamo
