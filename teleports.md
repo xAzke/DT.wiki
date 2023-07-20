@@ -1,0 +1,4 @@
+- /markteleport - Marcas la posicion de un TP
+- /createteleport 'nombre' - Creas un TP en tu posicio actual
+- /deleteteleport o /delteleport 'id' - Eliminas un TP en concreto
+- /nearbyteleports - Consultas los TP cercanos a tu personaje
