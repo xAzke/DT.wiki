@@ -1,0 +1,4 @@
+- /robar - Comienzas a robar un vehiculo o un interior
+- /autorizar - Autorizas el robo
+- /anularrobo - Cancelas el robo que estas ejecutando
+- /anularrobostaff - Cancelas un robo que autorizaste anteriormente
