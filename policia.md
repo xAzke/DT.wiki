@@ -1,0 +1,41 @@
+**El sistema de clavos no funciona, y produce un lag horrible, por el mal uso de un onClientRender**
+
+- /tirarclavos - Tirar una banda de clavos al suelo 
+- /quitarclavos 'id' - Recoges una banda de clavos del suelo
+- /nearbyclavos - Consultas los clavos que estan cerca de tu personaje
+- /cuerda - Bajas con una cuerda de un helicoptero
+- /multar 'jugador' 'costo' 'razon' - Multas a un jugador
+- /multar2 'jugador' 'costo' 'razon' - Realiza la misma accion que el /multar
+- /multarveh 'veh' 'costo' 'razon' - Aplica una multa a un vehiculo
+- /consultarmultas - Consulta las multas
+- /cseguridad - Comienzas a ver las camaras de seguridad
+- /panel - Abres el panel policial
+- /am - Arregla algo de los robos (Comando Desactivado)
+- /fuego2 - Crea un fuego en tu posicion actual
+- /duty - Entras en el servicio policial
+- /avisarpd o /avisarsd - Envias un aviso a la policia
+- /alc o /alcoholimetro o /alcohol 'jugador' - Compruebas el nivel de alcohol de otro jugador
+- /ref - Solicitas refuerzos
+- /pan o /panico - Activas el boton de panico
+- /dref - Mandas tu posicion por la radio departamental
+- /cachear 'jugador' - Revisas las pertenencias de un jugador
+- /quitarfreno - Quitas el freno de un vehiculo
+- /arrestar 'jugador' 'tiempo' 'razon' - Envias a un jugador a la carcel
+- /placa 'jugador' - Enseñas tu placa policial a otro jugador
+- /esposar 'jugador' - Colocas las esposas a otro jugador
+- /mpol - Mejora algunas armas (Comando Desactivado)
+- /armaspd - Obtienes un pack de armas de la policia
+- /cargadorespd - Obtienes cargadores para las armas de policia
+- /utilespd - Obtienes algunos items utiles para el rol policial
+- /municionpd - Obtienes municion para los cargadores
+- /liberar 'jugador' - Sacas de la carcel a un jugador
+- /chaleco - Obtienes un chaleco antibalas
+- /dic 'Nombre_Apellido' - Entras en el servicio DIC (Comando Desactivado)
+- /nodic - Sales de el servicio DIC (Comando Desactivado)
+- /pagofac - Regularizas las multas (No entiendo mucho para que sirve)
+- /pd(1-4) - Abres una puerta de la comisaria
+- /pdc - Abres la puerta de la celdas
+- /pdj - Abres una puerta de la comisaria
+- /radarp - Activas el radar policial
+- /tazer - Activas el tazer
+- /goma - Activas las balas de goma
