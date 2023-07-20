@@ -1,0 +1,4 @@
+- /createshop 'tienda' - Creas una tienda en tu posicion actual
+- /deleteshop o /delshop 'id' - Eliminas una tienda en concreto
+- /nearbyshops - Consultas las tiendas cercanas a tu personaje
+- /dispararme - Creas un ped con una mp5 que esta disparandote (Comando Desactivado)
