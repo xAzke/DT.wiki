@@ -1,0 +1,2 @@
+- /reparto - Comienzas el trabajo de repartidor de la faccion TTL
+- /areparto - Anulas el reparto en curso
