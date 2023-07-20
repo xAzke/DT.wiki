@@ -1,0 +1,3 @@
+- /stopanim - Detienes la animacion actual
+- /veranims o /veranimaciones - Obtienes las animaciones disponibles
+- /anims o /animaciones - Abre un panel de animaciones
