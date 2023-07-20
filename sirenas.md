@@ -1,0 +1,4 @@
+- /luces 'tipo' - Activas o desactivas las luces de emergencia
+- /sonoras - Activas la sirena del vehiculo
+- /sgrua - Activas o desactivas las luces de servicio de la grua
+- /ssweeper - Activas o desactivas las luces de servicio del sweeper
