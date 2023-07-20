@@ -1,0 +1,3 @@
+- /misf o /misfrecuencias - Abres el panel de la radio
+- /whisper - Activas el modo para hablar con toda la faccion
+- /voz - Muestra algunos comandos del sistema de voz por frecuencia
