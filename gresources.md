@@ -1,0 +1,2 @@
+- /restartall - Reinicias todos los resources del servidor
+- /startall - Activas todos los resources del servidor (Comando desactivado)
