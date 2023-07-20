@@ -1,0 +1,2 @@
+- /rpermf - Recarga los permisos del foro (Comando desactivado)
+- /foro - Creo que es algo para vincular tu cuenta con el foro
