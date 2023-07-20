@@ -1,0 +1,5 @@
+- /salidasec - Te envia a una posicion en concreto (Tiene que ver con el trafico de armas o algo asi)
+- /abrirc - Abres una caja ¿que contiene una invitacion? (Igual esta vinculado con las armas) (Comando desactivado)
+- /tirararma o /dejararma - Dejas el arma que tienes en la mano en el suelo
+- /cogerarma o /recogerarma - Recoges tu arma del suelo
+- /dararma 'jugador' - Le das el arma que tienes en la mano a otro jugador
