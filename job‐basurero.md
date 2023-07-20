@@ -1,0 +1,1 @@
+- /rbot - Desbugeas al ped del trabajo de basurero (Comando Desactivado)
