@@ -1,4 +1,4 @@
-# Nunca te respondas tu propia duda el sistema te va a banear si lo haces
+**Nunca te respondas tu propia duda el sistema te va a banear si lo haces**
 
 - /report o /reportar 'jugador' 'texto' - Reportas a un jugador (Comando obsoleto)
 - /duda 'texto' - Envias una duda
