@@ -1,0 +1,2 @@
+- /reloadpermissions - Reinicias los permisos del ACL
+- /changechar - Abre la ventana para cambiar de personajes
