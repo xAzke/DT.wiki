@@ -1,0 +1,10 @@
+- /re o /reply 'texto' - Responde el ultimo SMS (Comando Desactivado)
+- /contestar o /colgar - Comandos anteriores del tlf (Comando Obsoleto)
+- /llamar o /call 'tu numero' 'otro numero' - Comienzas una llamada telefonica
+- /sms 'numero' 'texto' - Envias un SMS
+- /llamarfijo o /llamarint - Realizas una llamada a un telefono fijo
+- /p 'texto' - Envias un mensaje cuando estas en llamada
+- /llamarf 'numero' - Realiza una llamada a un servicio o faccion
+- /servicios o /numeros - Obtienes los numeros de los servicios y de las facciones
+- /localizarnumero 'numero' - Obtienes la posicion de un jugador mediante su numero telefonico
+- /taxi - Solicitas un taxi a tu posicion actual
