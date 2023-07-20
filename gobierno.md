@@ -1,0 +1,5 @@
+- /factions o /empresas - Obtienes las facciones creadas?
+- /darpresupuesto 'faccion' 'cantidad' - Le das presupuesto a una faccion en concreto
+- /quitarpresupuesto 'faccion' 'cantidad' - Le quitas presupuesto a una faccion en concreto
+- /empresa o /faction 'faccion' - Obtienes algunos datos de alguna faccion en concreto
+- /electricidad - Activas o desactivas el suministro electrico en la Fort Carson
