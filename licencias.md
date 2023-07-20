@@ -1,0 +1,5 @@
+- /licencia 'tipo' - Comienzas la prueba para sacar la licencia
+- /darlicenciaarmas 'jugador' 'id arma' 'costo' - Entregas la licencia de un arma a un jugador (Disponible unicamente para la faccion de justicia)
+- /quitarlicenciaarmas 'id licencia' - Anulas una licencia de armas
+- /licencias - Ves las licencias que tienes actualmente
+- /retirarpuntos o /rp 'jugador' 'puntos' - Retiras puntos de licencia a un jugador en concreto
