@@ -1,0 +1,2 @@
+- /crun - Ejecutas una funcion de lado cliente
+- /srun - Ejecutas una funcion de lado servidor
