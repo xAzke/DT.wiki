@@ -1,0 +1,9 @@
+- /limpiaravisos - Limpias los avisos de las facciones
+- /setfaction 'jugador' 'faccion' - Seteas una faccion a un jugador en concreto
+- /setfactionrights 'jugador' 'faccion' 'nivel' - Seteas los permisos de un jugador dentro de la faccion
+- /setfactionrank 'jugador' 'faccion' 'rango' - Seteas el rango del jugador dentro de la faccion
+- /fixgu - Realiza unos fix a las facciones creo (Comando desactivado)
+- /ropatrabajo 'tipo' - Te colocas la ropa de la faccion
+- /ropatortura 'tipo' - Te colocas la ropa de tortura (Es la ropa de masoca del gta sa default)
+- /qrt - Te quitas la ropa de trabajo
+- /showfaction - Abres el panel de faccion
