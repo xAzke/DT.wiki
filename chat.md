@@ -1,0 +1,29 @@
+- /togglecursor - Activas o desactivas el cursor en la pantalla
+- /f 'texto' - Chat faccion
+- /do 'texto' - Entorno
+- /susurrar 'texto' - Susurro
+- /gritar 'texto' - Grito
+- /meg o /megafono 'texto' - Megafono
+- /b o /LocalOOC 'texto'- Fuera del PJ
+- /o o /GlobalOOC 'texto' - Fuera del PJ Global
+- /w o /WalkieTalkie 'texto' - Chat WalkieTalkie
+- /announce o /ann 'texto' - Envias un anuncio global
+- /adminchat o /a 'texto' - Chat Administradores
+- /modchat o /m 'texto' - Chat Moderadores
+- /md 'texto' - Activas automaticamente el modchat
+- /department o /dept o /d - Chat Departamental
+- /pm o /mp 'jugador' 'texto' - Mensajes privados con otro jugador
+- /togglemp - Activas o desactivas los mensajes privados
+- /toggleradio - Activas o desactivas la radio
+- /forzarmodchat - Fuerzas el modchat a todos los staff
+- /togglemodchat - Activas o desactivas los mensaje del modchat
+- /mutemp 'jugador' - Activas o desactivas los mp a un jugador en concreto
+- /moneda o /tirarmoneda - Tiras una moneda al aire
+- /intentar 'accion' - Intentas realizar una accion
+- /dado o /tirardado - Tiras un dado
+- /ad 'texto' - Envias un anuncio (Mediante la radio o algo por el estilo)
+- /n 'texto' - Envias un mensaje por la radio
+- /entrevista 'jugador' - Comienzas a entrevistar a un jugador
+- /en 'texto' - Hablas por el chat de la entrevista
+- /camara - Obtienes una camara
+- /toggleooc o /disableooc o /enableooc o /togooc - Activas o desactivas el GlobalOOC
