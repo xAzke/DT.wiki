@@ -1,0 +1,10 @@
+- /comprarmascota 'tipo' 'nombre' - Compras una mascota (Comando Desactivado)
+- /crearmascota 'tipo' 'nombre' - Creas una mascota en tu posicion actual (Comando Desactivado)
+- /borrarmascota 'id' - Eliminas una mascota (Comando Desactivado)
+- /msigueme 'id' - Ordenas a tu mascota que te siga 
+- /mespera 'id' - Ordenas a tu mascota que se quede en ese lugar
+- /mdormir 'id' - Dejas a tu mascota durmiendo
+- /ayudamascotas - Muestra algunos comandos del sistema de mascotas
+- /gotom 'id' - Te warpeas a una mascota en concreto
+- /getm 'id' - Traes una mascota a tu posicion actual
+- /mcollar 'id' - Revisas el collar de unas mascota
