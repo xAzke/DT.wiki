@@ -1,0 +1,1 @@
+- /hud - Ocultas los elementos del hud
