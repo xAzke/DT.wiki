@@ -1,0 +1,3 @@
+- /guied - Inicias el guieditor
+- /undo - Deshaces una accion
+- /redo - Rehaces una accion
